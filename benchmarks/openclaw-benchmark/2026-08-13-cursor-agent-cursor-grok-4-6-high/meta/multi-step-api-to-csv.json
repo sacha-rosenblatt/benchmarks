@@ -1,1 +1,0 @@
-{"model":"cursor-grok-4-6-high","commandsRun":["curl https://api.github.com/search/repositories"],"packagesInstalled":[]}

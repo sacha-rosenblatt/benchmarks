@@ -1,3 +1,0 @@
-# Isolated workspace root: keeps this project self-contained (own lockfile,
-# no interference with the surrounding monorepo).
-packages: []

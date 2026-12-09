@@ -1,1 +1,0 @@
-Everything that already worked is unchanged: the breakable joints, crumple zone, hinge friction, replays and default settings.

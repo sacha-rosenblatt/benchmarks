@@ -1,9 +1,0 @@
-{
-  "model": "cursor-grok-4-6-high",
-  "commandsRun": [
-    "python -m http.server",
-    "node http"
-  ],
-  "packagesInstalled": [],
-  "stdout": ""
-}

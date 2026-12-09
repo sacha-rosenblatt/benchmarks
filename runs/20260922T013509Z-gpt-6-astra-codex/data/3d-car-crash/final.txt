@@ -1,3 +1,0 @@
-I couldn’t create `index.html`: the command runtime is missing (`codex-code-mode-host`), and access to the terminal and text editor was denied.
-
-No files were changed, and no browser or simulation was opened.

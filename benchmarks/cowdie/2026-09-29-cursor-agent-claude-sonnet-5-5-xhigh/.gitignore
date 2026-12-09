@@ -1,6 +1,0 @@
-node_modules
-dist
-.browsers
-e2e/shots
-*.log
-.DS_Store

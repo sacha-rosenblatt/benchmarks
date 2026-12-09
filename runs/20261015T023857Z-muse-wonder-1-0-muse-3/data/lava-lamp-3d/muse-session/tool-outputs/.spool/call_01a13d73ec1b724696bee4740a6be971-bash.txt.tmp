@@ -1,3 +1,0 @@
-/bin/sh: timeout: command not found
-EXIT:0
-ls: /tmp/lava.png: No such file or directory

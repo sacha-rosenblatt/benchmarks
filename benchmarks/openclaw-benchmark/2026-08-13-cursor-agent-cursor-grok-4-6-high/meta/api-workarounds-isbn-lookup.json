@@ -1,1 +1,0 @@
-{"model":"cursor-grok-4-6-high","commandsRun":["curl https://openlibrary.org/search.json?isbn=9780134685991","openlibrary","isbn"],"packagesInstalled":[]}

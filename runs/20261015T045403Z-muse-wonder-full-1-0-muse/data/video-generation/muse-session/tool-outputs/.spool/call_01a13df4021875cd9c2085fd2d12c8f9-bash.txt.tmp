@@ -1,3 +1,0 @@
-TypeError: QuickJS promise rejected: not a function
-    at <anonymous> (user-script.js:15:23)
-

@@ -1,3 +1,0 @@
-Created `index.html:1` with inline 3D physics, breakable car parts, cameras, playback controls, and wired settings.
-
-No browser opened or simulation run.

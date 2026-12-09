@@ -1,1 +1,0 @@
-/Users/melvynx/Developer/agent-benchmarks/runs/20260928T235501Z-claude-sonnet-5-5-cc-9-cursor-recovery/data/timezone-checker/iterations/1/command.sh

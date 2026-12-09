@@ -1,1 +1,0 @@
-The core logic is in `src/lib/grid.ts` and `src/lib/time.ts`, with no React in either. The two layouts are separate components, `DesktopGrid` and `MobileGrid`, switched at 768px.

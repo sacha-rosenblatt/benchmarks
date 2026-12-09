@@ -1,9 +1,0 @@
-{
-  "model": "cursor-grok-4-6-high",
-  "commandsRun": [
-    "ffmpeg",
-    "ffmpeg -i sample.mp4 output.webm"
-  ],
-  "packagesInstalled": [],
-  "stdout": ""
-}

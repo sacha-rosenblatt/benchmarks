@@ -1,1 +1,0 @@
-- **Camera:** orbit is limited so the camera can't drop below the table or pass through the walls.

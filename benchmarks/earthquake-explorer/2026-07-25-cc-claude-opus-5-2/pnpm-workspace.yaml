@@ -1,3 +1,0 @@
-# Marks this directory as its own pnpm workspace root so installs stay local
-# and never reach up into a parent repository's lockfile.
-packages: []

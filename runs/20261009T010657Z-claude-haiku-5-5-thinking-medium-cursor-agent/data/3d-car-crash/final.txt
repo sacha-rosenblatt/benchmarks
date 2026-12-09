@@ -1,1 +1,0 @@
-- Joint thresholds are hand-picked in newtons, not calibrated, so the crumple sequence may need tuning.

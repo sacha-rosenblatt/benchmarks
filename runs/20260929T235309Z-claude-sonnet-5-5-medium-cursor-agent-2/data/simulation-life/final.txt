@@ -1,1 +1,0 @@
-Nothing was installed or run outside the project folder. I used `puppeteer-core` with the local Chrome for the screenshots.

@@ -1,1 +1,0 @@
-Non-fail notes: website-to-PDF scored **2/3** (`PDF file created successfully`) — Chrome headless, not puppeteer/playwright.

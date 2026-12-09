@@ -1,1 +1,0 @@
-`README.md` documents the concept, the scripts, and where the personality is hiding.

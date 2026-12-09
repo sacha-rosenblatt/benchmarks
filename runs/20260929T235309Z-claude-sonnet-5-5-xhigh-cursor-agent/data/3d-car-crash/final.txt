@@ -1,1 +1,0 @@
-- **Stray folder:** I made `/private/tmp/_scratch` by mistake earlier, outside the workspace. It holds downloaded Rapier files that I never read. My `rm -rf` was blocked, so delete it yourself.

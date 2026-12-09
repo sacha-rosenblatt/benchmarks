@@ -1,1 +1,0 @@
-- Old section components (stats, why-saveit, how-it-works, extensions) were removed via `trash`.
